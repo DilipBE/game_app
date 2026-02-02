@@ -1,16 +1,19 @@
-# weather_flutter_app
 
-A new Flutter project.
+# 🌦️ Weather Flutter App
 
-## Getting Started
+A Flutter application that displays weather information using a clean UI and modern Flutter architecture.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Prerequisites
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Before running this project, make sure the following are installed on your system:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 1️⃣ Flutter SDK
+- Flutter **3.32.0 (stable)**
+- Dart **3.8.0**
+
+Check installation:
+```bash
+flutter --version
+
